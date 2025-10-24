@@ -1,0 +1,20 @@
+{
+    "admin_id": 7897604200,
+    "bot_token": "8370918016:AAFZ-tX0QkItIEzLN5Q8iDhHZwhGr-FgWy8",
+    "price_per_minute": 0.5,
+    "min_duration_for_stats": 3,
+    "texts": {
+        "welcome": "Добро пожаловать!",
+        "profile": "Ваш профиль:\nПринято номеров сегодня: {today_count}\nЗаработок: {earnings} руб.",
+        "support": "По всем вопросам обращайтесь к @support",
+        "number_submitted": "Номер принят в обработку!",
+        "in_work": "В работе\nСтал: {start_time}",
+        "failed": "Стал: {start_time}\nСлет: {end_time}\nОтстоял: {duration} мин.",
+        "earnings_calculated": "Заработано: {earnings} руб."
+    },
+    "photos": {
+        "approved": "approved.jpg",
+        "in_work": "in_work.jpg",
+        "failed": "failed.jpg"
+    }
+}
